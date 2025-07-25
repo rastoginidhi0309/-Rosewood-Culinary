@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Online Examination</h2>
+        <form action="/submit_exam" method="post">
+            {% for q in questions %}
+            <div class="question">
+                <p><strong>Q{{ loop.index }}: {{ q.text }}</strong></p>
+                {% for option in q.options %}
+                    <label>
+                        <input type="radio" name="question_{{ q.id }}" value="{{ option }}" required> {{ option }}
+                    </label><br>
+                {% endfor %}
+            </div>
+            <hr>
+            {% endfor %}
+            <button type="submit" class="btn">Submit Exam</button>
+        </form>
+    </div>
+</body>
+</html>
