@@ -1,0 +1,89 @@
+ye mera pura index.html ka code h                                                        <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Kitchen Product Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛒 Rosewood Culinary</h1>
+
+    <div class="header-buttons">
+      <a href="login.html" class="btn">Login</a>
+      <a href="register.html" class="btn">Register</a>
+      <a href="cart.html" class="btn">Cart 🛍️</a>
+    </div>
+
+    <input type="text" id="searchBar" placeholder="Search for a product..." />
+  </header>
+
+  <main id="product-list">
+    <div class="product-card">
+      <img src="images/masala.jpg" alt="Masala Dabba" />
+      <h2>Masala Dabba</h2>
+      <p>₹599</p>
+      <button onclick="placeOrder(this, 'Masala Dabba', 599)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/cooker.jpg" alt="Pressure Cooker" />
+      <h2>Pressure Cooker</h2>
+      <p>₹2099</p>
+      <button onclick="placeOrder(this, 'Pressure Cooker', 2099)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/chakla.jpg" alt="Chakla Belan" />
+      <h2>Chakla Belan</h2>
+      <p>₹499</p>
+      <button onclick="placeOrder(this, 'Chakla Belan', 499)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/idli.jpg" alt="Idli Maker" />
+      <h2>Idli Maker</h2>
+      <p>₹2299</p>
+      <button onclick="placeOrder(this, 'Idli Maker', 2299)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/chapati.jpg" alt="Insulated Chapati Box" />
+      <h2>Insulated Chapati Box</h2>
+      <p>₹999</p>
+      <button onclick="placeOrder(this, 'Insulated Chapati Box', 999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/kadai.jpg" alt="Stainless Steel Kadai" />
+      <h2>Stainless Steel Kadai</h2>
+      <p>₹1299</p>
+      <button onclick="placeOrder(this, 'Stainless Steel Kadai', 1299)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/knife.jpg" alt=" High Carbon Steel Ultra Sharp Knife" />
+      <h2> High Carbon Steel Ultra Sharp Knife</h2>
+      <p>₹699</p>
+      <button onclick="placeOrder(this, ' High Carbon Steel Ultra Sharp Knife', 699)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/mixer.jpg" alt="Mixer Grinder" />
+      <h2>Mixer Grinder</h2>
+      <p>₹2999</p>
+      <button onclick="placeOrder(this, 'Mixer Grinder', 2999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/stove.jpg" alt="Prestige Gas Stove Perfect" />
+      <h2>Prestige Gas Stove Perfect</h2>
+      <p>₹6899</p>
+      <button onclick="placeOrder(this, 'Prestige Gas Stove Perfect', 6899)">Add to Cart</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
